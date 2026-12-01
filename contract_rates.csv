@@ -1,0 +1,16 @@
+carrier,route,vehicle_type,agreed_rate,fuel_cap_pct,late_pct_per_day,max_late_pct
+Rift Haulers Ltd,Mombasa-Nairobi,28T,95000,8,5,20
+Rift Haulers Ltd,Mombasa-Nairobi,14T,65000,8,5,20
+Rift Haulers Ltd,Nairobi-Kisumu,14T,62000,8,5,20
+Rift Haulers Ltd,Nairobi-Nakuru,7T,28000,8,5,20
+Rift Haulers Ltd,Nairobi-Eldoret,14T,70000,8,5,20
+Coastline Freight Ltd,Mombasa-Nairobi,28T,98000,5,5,20
+Coastline Freight Ltd,Mombasa-Nairobi,14T,67000,5,5,20
+Coastline Freight Ltd,Nairobi-Kisumu,14T,64000,5,5,20
+Coastline Freight Ltd,Nairobi-Nakuru,7T,29000,5,5,20
+Coastline Freight Ltd,Nairobi-Eldoret,14T,72000,5,5,20
+Highland Cargo Ltd,Mombasa-Nairobi,28T,92000,6,4,16
+Highland Cargo Ltd,Mombasa-Nairobi,14T,63000,6,4,16
+Highland Cargo Ltd,Nairobi-Kisumu,14T,60000,6,4,16
+Highland Cargo Ltd,Nairobi-Nakuru,7T,27000,6,4,16
+Highland Cargo Ltd,Nairobi-Eldoret,14T,68000,6,4,16

@@ -1,0 +1,70 @@
+﻿invoice_id,carrier,shipment_id,issue_type,flagged_amount,explanation
+INV-01087,COASTLINE FREIGHT,,INVOICE_TOTAL_MISMATCH,5000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01092,COASTLINE FREIGHT,,INVOICE_TOTAL_MISMATCH,2000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01147,COASTLINE FREIGHT,,INVOICE_TOTAL_MISMATCH,2000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01196,COASTLINE FREIGHT,,INVOICE_TOTAL_MISMATCH,3000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01326,COASTLINE FREIGHT,,INVOICE_TOTAL_MISMATCH,1500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01030,COASTLINE FREIGHT LTD,,INVOICE_TOTAL_MISMATCH,2000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01036,COASTLINE FREIGHT LTD,,INVOICE_TOTAL_MISMATCH,2000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01047,COASTLINE FREIGHT LTD,,FUEL_SURCHARGE_ABOVE_CAP,537.0,Fuel surcharge exceeds the configured cap. Confirm the contract calculation method before claiming recovery.
+INV-01047,COASTLINE FREIGHT LTD,,INVOICE_TOTAL_MISMATCH,2500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01117,COASTLINE FREIGHT LTD,,INVOICE_TOTAL_MISMATCH,3000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01133,COASTLINE FREIGHT LTD,,INVOICE_TOTAL_MISMATCH,1500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01135,COASTLINE FREIGHT LTD,,INVOICE_TOTAL_MISMATCH,1500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01144,COASTLINE FREIGHT LTD,,INVOICE_TOTAL_MISMATCH,2500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01151,COASTLINE FREIGHT LTD,,INVOICE_TOTAL_MISMATCH,3000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01162,COASTLINE FREIGHT LTD,,INVOICE_TOTAL_MISMATCH,1500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01171,COASTLINE FREIGHT LTD,,INVOICE_TOTAL_MISMATCH,2000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01194,COASTLINE FREIGHT LTD,,INVOICE_TOTAL_MISMATCH,3500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01278,COASTLINE FREIGHT LTD,,INVOICE_TOTAL_MISMATCH,1500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01281,COASTLINE FREIGHT LTD,,INVOICE_TOTAL_MISMATCH,2000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01320,COASTLINE FREIGHT LTD,,INVOICE_TOTAL_MISMATCH,1500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01415,COASTLINE FREIGHT LTD,,FUEL_SURCHARGE_ABOVE_CAP,1792.0,Fuel surcharge exceeds the configured cap. Confirm the contract calculation method before claiming recovery.
+INV-01417,COASTLINE FREIGHT LTD,,FUEL_SURCHARGE_ABOVE_CAP,1243.0,Fuel surcharge exceeds the configured cap. Confirm the contract calculation method before claiming recovery.
+INV-01417,COASTLINE FREIGHT LTD,,INVOICE_TOTAL_MISMATCH,2500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01014,HIGHLAND CARGO,,INVOICE_TOTAL_MISMATCH,2500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01143,HIGHLAND CARGO,,INVOICE_TOTAL_MISMATCH,1500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01208,HIGHLAND CARGO,,INVOICE_TOTAL_MISMATCH,2000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01344,HIGHLAND CARGO,,INVOICE_TOTAL_MISMATCH,1500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01027,HIGHLAND CARGO LTD,,INVOICE_TOTAL_MISMATCH,2500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01103,HIGHLAND CARGO LTD,,INVOICE_TOTAL_MISMATCH,2000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01155,HIGHLAND CARGO LTD,,INVOICE_TOTAL_MISMATCH,1500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01240,HIGHLAND CARGO LTD,,FUEL_SURCHARGE_ABOVE_CAP,872.0,Fuel surcharge exceeds the configured cap. Confirm the contract calculation method before claiming recovery.
+INV-01292,HIGHLAND CARGO LTD,,INVOICE_TOTAL_MISMATCH,3000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01293,HIGHLAND CARGO LTD,,INVOICE_TOTAL_MISMATCH,3000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01343,HIGHLAND CARGO LTD,,INVOICE_TOTAL_MISMATCH,3000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01360,HIGHLAND CARGO LTD,,INVOICE_TOTAL_MISMATCH,2000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01376,HIGHLAND CARGO LTD,,INVOICE_TOTAL_MISMATCH,4000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01393,HIGHLAND CARGO LTD,,FUEL_SURCHARGE_ABOVE_CAP,2714.0,Fuel surcharge exceeds the configured cap. Confirm the contract calculation method before claiming recovery.
+INV-01404,HIGHLAND CARGO LTD,,INVOICE_TOTAL_MISMATCH,2500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01065,RIFT HAULERS,,INVOICE_TOTAL_MISMATCH,1500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01141,RIFT HAULERS,,INVOICE_TOTAL_MISMATCH,6000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01148,RIFT HAULERS,,INVOICE_TOTAL_MISMATCH,1500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01238,RIFT HAULERS,,INVOICE_TOTAL_MISMATCH,2500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01274,RIFT HAULERS,,INVOICE_TOTAL_MISMATCH,1500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01334,RIFT HAULERS,,INVOICE_TOTAL_MISMATCH,1500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01368,RIFT HAULERS,,INVOICE_TOTAL_MISMATCH,3000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01005,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,2000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01015,RIFT HAULERS LTD,,FUEL_SURCHARGE_ABOVE_CAP,884.0,Fuel surcharge exceeds the configured cap. Confirm the contract calculation method before claiming recovery.
+INV-01023,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,3000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01064,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,3000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01081,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,2000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01086,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,2000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01123,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,2000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01167,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,2500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01189,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,3000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01190,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,2500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01197,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,2500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01235,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,3000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01260,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,3000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01284,RIFT HAULERS LTD,,FUEL_SURCHARGE_ABOVE_CAP,563.0,Fuel surcharge exceeds the configured cap. Confirm the contract calculation method before claiming recovery.
+INV-01286,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,5000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01309,RIFT HAULERS LTD,,BASE_CHARGE_ABOVE_CONTRACT,5500.0,Base charge exceeds the configured contract rate.
+INV-01322,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,2000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01323,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,2000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01333,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,1000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01377,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,2500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01383,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,1000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01391,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,2500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01408,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,6000.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
+INV-01413,RIFT HAULERS LTD,,INVOICE_TOTAL_MISMATCH,1500.0,Invoice total exceeds the sum of the recorded charge components. Check for omitted line items or arithmetic errors.
